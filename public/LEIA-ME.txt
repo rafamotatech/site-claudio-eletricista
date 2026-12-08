@@ -1,0 +1,21 @@
+ATUALIZACAO DO SITE - CLAUDIO ELETRICISTA
+
+Como aplicar:
+1. Faça uma cópia de segurança dos arquivos atuais src/App.jsx e src/App.css.
+2. Extraia esta pasta na raiz do projeto claudio-eletricista.
+3. Quando o Windows perguntar, permita substituir App.jsx e App.css.
+4. Confirme que as imagens ficaram em public/images/.
+5. Se o servidor Vite já estiver rodando, salve os arquivos e atualize o navegador.
+
+O pacote contém:
+- src/App.jsx atualizado com galeria e links de WhatsApp.
+- src/App.css atualizado com o visual da galeria e responsividade.
+- public/images/ com 8 fotos otimizadas.
+
+WhatsApp configurado:
++55 11 98347-7753
+Link direto: https://wa.me/5511983477753
+
+As imagens 03 e 05 foram deixadas de fora da galeria inicial por mostrarem caixas/condutores expostos
+ou uma apresentação visual menos adequada para divulgação. Elas continuam no pacote separado de fotos
+se você quiser avaliá-las depois.
